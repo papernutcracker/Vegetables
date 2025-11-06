@@ -1,0 +1,25 @@
+body {
+    background-color: gray;
+    margin: 0;
+    padding: 30px;
+}
+
+ol {
+    background-color: pink;
+    list-style: none;
+    margin: 0;
+    padding: 20px 20px 10px 20px;
+}
+
+li {
+    background-color: rgb(231, 64, 203);
+}
+
+span {
+    background-color: rgb(136, 48, 188);
+}
+
+p {
+    margin-top: 0px;
+    margin-bottom: 10px;
+}
